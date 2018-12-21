@@ -6,7 +6,7 @@ Device| Voltage | Current
 --- | :---: | :---:
 Coin Acceptor | 12V | 450mA (at instant of collection)
 Solenoid | 12V | 650mA
-Arduino UNO | 12V (see note 1) | &lt; 100mA (see note 2)
+Arduino UNO | 12V (see note 1) | &lt; 500mA (see note 2)
 
 ```
 Note 1: strictly speaking, the Arduino UNO board is not a 12V device
@@ -18,9 +18,11 @@ is to separate the 5V lines:
 - Atmega328 microcontroller;
 ```
 ```
-Note 2: the estimate takes into account the current used by the LED
-(powered by pin D4) and the RFID reader (powered from the 3.3V voltage
-output on the board)
+Note 2: the estimate takes into account the current used by:
+- the LED (powered by pin D4);
+- the RFID reader (powered from the 3.3V voltage output on the board);
+- the LCD;
+- the ultrasonic sensor;
 ```
 
 (next - [Power Supply: 12V DC to 5V DC](../wiki/Power-Supply:-12V-DC-to-5V-DC))
