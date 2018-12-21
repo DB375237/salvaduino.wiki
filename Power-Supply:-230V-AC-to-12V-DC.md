@@ -13,9 +13,9 @@ Note 1: strictly speaking, the Arduino UNO board is not a 12V device
 as it can also be powered by a 5V voltage source.
 The choice to power the Arduino with a 12V voltage (via the Vin socket)
 is to separate the 5V lines:
-* ultrasonic sensor;
-* LCD display;
-* Atmega328 microcontroller;
+- ultrasonic sensor;
+- LCD display;
+- Atmega328 microcontroller;
 ```
 ```
 Note 2: the estimate takes into account the current used by the LED
