@@ -1,4 +1,3 @@
-# Arduino controlled money box (aka Salvaduino)
 The aim of the project is to build a money box controlled by an Arduino board. 
 
 The money box:
