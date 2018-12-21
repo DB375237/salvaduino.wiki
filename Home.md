@@ -26,4 +26,4 @@ The firmware for the money box was written in Arduino 1.8.7.
 ### License Information
 The project hardware and software are released under CC0 1.0 Universal.
 
-## Block Diagram
+(next - Block Diagram)
