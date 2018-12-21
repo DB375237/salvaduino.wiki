@@ -13,7 +13,8 @@ Arduino UNO | 12V (see note 1) | &lt; 100mA (see note 2)
 
 ```
 Note 1: strictly speaking, the Arduino UNO board is not a 12V device
-as it can also be powered by a 5V voltage source. The choice to power the Arduino with a 12V voltage
+as it can also be powered by a 5V voltage source.
+The choice to power the Arduino with a 12V voltage
 (via the Vin socket) is for convenience only: the coin acceptor is powered from the 12V outlet on the screw shield
 used to simplify wiring.
 ```
