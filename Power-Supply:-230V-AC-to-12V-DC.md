@@ -20,3 +20,5 @@ Note 2: the estimate takes into account the current used by the LED
 (powered by pin D4) and the RFID reader (powered from the 3.3V voltage
 output on the board)
 ```
+
+(next - [Power Supply: 12V DC to 5V DC](../wiki/Power-Supply:-12V-DC-to-5V-DC))
