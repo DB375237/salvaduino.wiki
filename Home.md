@@ -10,20 +10,20 @@ The money box:
 
 The money box ('salvadanaio' in italian) has been nicknamed, following an established tradition among makers, 'salvaduino'. 
 
-### Board/Microcontroller
+## Board/Microcontroller
 The money box is controlled by an Arduino UNO (rev. 1). At the heart of the board lies an ATmega328P microcontroller that, with the following specifications, has more than enough processing power for the task:
 * Flash Memory: 32 KB;
 * RAM: 2 KB;
 * EEPROM: 1 KB;
 * Clock: 16 MHz;
 	
-### IDE
+## Software/IDE
 The firmware for the money box was written in Arduino 1.8.7.
 
-### Software
-(can be found [here](https://github.com/DB375237/salvaduino))
+* code can be found [here](https://github.com/DB375237/salvaduino);
+* Arduino IDE can be found [here](https://www.arduino.cc/en/Main/Software);
 
 ### License Information
 The project hardware and software are released under CC0 1.0 Universal.
 
-### Block Diagram
+## Block Diagram
