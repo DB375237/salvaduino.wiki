@@ -1,5 +1,3 @@
-
-## Power Supply: 230V AC - 12V DC (1A min.)
 ![230V AC - 12V DC 1A](https://github.com/DB375237/salvaduino/blob/master/documents/salvaduino-230-12.png)
 The purpose of this power supply is to convert the mains voltage (230V AC in Italy) to the 12V DC required by the 12V devices used in the money box.
 Since, by construction, the coin acceptor and the solenoid will never be activated at the same time, any device capable of providing a 1 A current (@12V) will be OK:
