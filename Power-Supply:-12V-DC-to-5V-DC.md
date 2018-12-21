@@ -1,6 +1,6 @@
 ![12V DC to 5V DC](https://github.com/DB375237/salvaduino/blob/master/documents/salvaduino-12-5.png)
-The purpose of this power supply is to convert the 12V DC required by the 12V devices used in the money box to the 5V DC used by the LCD display and the ultrasonic sensor.
-Since, by construction, the coin acceptor and the solenoid will never be activated at the same time, any device capable of providing a 1 A current (@12V) will be OK:
+The main purpose of this power supply is to convert the 12V DC required by the 12V devices used in the money box to the 5V DC used by the LCD display and the ultrasonic sensor.
+Any 12V to 5V step down converter capable of providing a few hundreds of mA will be OK:
 
 Device| Voltage | Current
 --- | :---: | :---:
@@ -8,18 +8,10 @@ Ultrasonic sensor | 5V | 15mA
 LCD display | 5V | 100mA (backlight ON)
 
 ```
-Note 1: strictly speaking, the Arduino UNO board is not a 12V device
-as it can also be powered by a 5V voltage source.
-The choice to power the Arduino with a 12V voltage (via the Vin socket)
-is to separate the 5V lines:
-- ultrasonic sensor;
-- LCD display;
-- Atmega328 microcontroller;
-```
-```
-Note 2: the estimate takes into account the current used by the LED
-(powered by pin D4) and the RFID reader (powered from the 3.3V voltage
-output on the board)
+Note: another reason the power supply is required is to avoid excessive current
+(and heat) in the 5V linear regulator on the Arduino board 
 ```
 
-(next - [Power Supply: 12V DC to 5V DC](../wiki/Power-Supply:-12V-DC-to-5V-DC))
+## Schematic
+
+(next - [Coin Acceptor](../wiki/Power-Supply:-12V-DC-to-5V-DC))
