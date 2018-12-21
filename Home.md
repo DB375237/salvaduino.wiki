@@ -1,11 +1,10 @@
 The aim of the project is to build a money box controlled by an Arduino board. 
 
 The money box:
-* accepts 0.50, 1 and 2 EUR coins;
+* accepts coins of three denominations (0.50, 1 and 2 EUR);
 * displays amount and number of coins on a 16 x 2 LCD;
-* amount and number of coins are stored in EEPROM to survive power losses
-(when coins are not accepted, a red LED is lit up);
-* stops accepting coins when its coin container is full;
+* amount and number of coins are stored in EEPROM to survive power losses;
+* stops accepting coins when its coin container is full (when coins are not accepted, a red LED is lit up); 
 * recognizes the owner via an RFID key fob (a Master tag is provided to change user's tag - e.g. in case of loss);
 * secures the coin container via a solenoid lock;
 
@@ -30,9 +29,9 @@ Arduino 1.8.7
 * #2 microswitches;
 * #1 5mm red LED;
 * #1 180Ω 1/4W resistor;
-* #1 1K0Ω 1/4W resistor;
-* #1 1K5Ω 1/4W resistor;
-* #1 3K3Ω 1/4W resistor;
+* #1 1K Ω 1/4W resistor;
+* #1 1K5 Ω 1/4W resistor;
+* #1 3K3 Ω 1/4W resistor;
 * #1 BDX53 NPN Darlington Transistor;
 * #1 1N4007 diode;
 * #1 5V & 12V DC power supply;
