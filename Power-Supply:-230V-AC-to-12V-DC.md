@@ -18,6 +18,7 @@ is to separate the 5V for the Atmega328 microcontroller from 5V lines to:
 ```
 ```
 Note 2: the estimate takes into account the current used by:
+- the Atmega328 microcontroller;
 - the LED (powered by pin D4);
 - the RFID reader (powered from the 3.3V voltage output on the board);
 - the LCD;
