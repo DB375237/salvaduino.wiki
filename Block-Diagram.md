@@ -19,6 +19,7 @@ is for convenience only: the coin acceptor is powered from the 12V outlet
 on the screw shield used to simplify wiring.
 ```
 ```
-Note 2: the estimate takes into account the current used by the LED and the RFID reader
-(powered from the 3.3V voltage output on the board)
+Note 2: the estimate takes into account the current used by the LED
+(powered by pin D4) and the RFID reader (powered from the 3.3V voltage
+output on the board)
 ```
