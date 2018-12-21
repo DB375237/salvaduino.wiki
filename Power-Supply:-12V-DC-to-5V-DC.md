@@ -14,4 +14,4 @@ Note: another reason the power supply is required is to avoid excessive current
 
 ## Schematic
 
-(next - [Coin Acceptor](../wiki/Power-Supply:-12V-DC-to-5V-DC))
+(next - [Coin Acceptor](../wiki/Coin-Acceptor))
