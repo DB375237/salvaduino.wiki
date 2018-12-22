@@ -10,5 +10,6 @@ So a driver has been built for the purpose.
 ## Solenoid Lock Driver
 ![Solenoid Lock](https://github.com/DB375237/salvaduino/blob/master/documents/solenoid-lock-driver.png)
 ## Solenoid Lock Driver Schematic
+![Solenoid Lock Driver Schematic](https://github.com/DB375237/salvaduino/blob/master/documents/salvaduino-solenoid-driver-schematic.png)
 
 
