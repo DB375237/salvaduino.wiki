@@ -14,6 +14,13 @@ Switch| Function| Value
 
 To provide users a visual clue that coins are rejected, digital pin 4 is connected also to a 3mm red LED via a 180Ω 1/4W resistor.
 
+## Coin Parameters Setting
+Parameter| Value| Coin
+:---: | :---: | :---:
+C1 | 1| 0.50 EUR
+C2 | 2| 1 EUR
+C3 | 4| 2 EUR
+
 ## Connections
 Arduino Pin| Function | Related code
 :---: | :---: | ---
