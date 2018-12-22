@@ -12,7 +12,7 @@ So a driver has been built for the purpose.
 
 A transistor is used as a switch to activate the solenoid.
 Information about how to use transistors as switches can be found [here](https://www.electronics-tutorials.ws/transistor/tran_4.html).<br/>
-A BDX53 NPN Darlington transistor was chosen for its high DC current gain and high DC Collector Current ([datasheet](https://github.com/DB375237/salvaduino/blob/master/datasheets/bdx54c.pdf)).
+A BDX53 ([datasheet](https://github.com/DB375237/salvaduino/blob/master/datasheets/bdx54c.pdf)) NPN Darlington transistor was chosen for its high DC current gain and high DC Collector Current.
 ### BDX53 Base Current
 Following the procedure described at the link provided above, with the formula Ib = Ic / hFE, transistor base current has been determined in about 1mA.<br/>
 ```
