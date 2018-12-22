@@ -8,7 +8,7 @@
 * #1 pushbutton;
 * #1 passive piezo buzzer;
 * #2 microswitches;
-* #1 5mm red LED;
+* #1 3mm red LED;
 * #1 180Ω 1/4W resistor;
 * #1 1K Ω 1/4W resistor;
 * #1 1K5 Ω 1/4W resistor;
