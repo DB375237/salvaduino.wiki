@@ -17,5 +17,6 @@ The NCP1117 in DPAK package has a thermal resistance (junction to ambient) of 67
 With this arrangement, the microcontroller and the 5V peripherals have separated power lines.
 
 ## Schematic
+![12V DC to 5V DC - Schematic](https://github.com/DB375237/salvaduino/blob/master/documents/salvaduino-12-5-schematic.png)
 
 (next - [Coin Acceptor](../wiki/Coin-Acceptor))
