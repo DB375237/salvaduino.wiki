@@ -11,7 +11,8 @@ LCD display | 5V | 100mA (backlight ON)
 Note: another reason the power supply is required is to avoid excessive current
 (and heat) in the 5V linear regulator on the Arduino board.
 At 12V @VIN, if the LCD was powered by the Arduino board, the 5V linear regulator
-would dissipate about 1W of heat [(12V - 5V) * .115A = 0.805W + Atmega328 + LED + RFID].
+would dissipate about 1W of heat [(12V - 5V) * .115A = 0.805W
++ Atmega328 + LED + RFID].
 ```
 
 ## Schematic
