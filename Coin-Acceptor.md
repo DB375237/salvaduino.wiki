@@ -1,3 +1,6 @@
+Reliable coin detection is a challanging task, so a dedicated peripheral was sought.
+The choice fell on the DG600F ([datasheet](https://github.com/DB375237/salvaduino/blob/master/datasheets/6CoinAcc.pdf)).
+
 Information about the coin acceptor can be found [here](https://www.sparkfun.com/products/11636).
 
 Guidance about how to set up the coin acceptor can be found [here](https://github.com/sparkfun/HaterMatic/wiki/Setting-up-the-coin-acceptor).
@@ -9,7 +12,7 @@ Switch| Function| Value
 3 | Interface (serial/parallel)| ON - RS232
 4 | Coin Reject | ON - a high level (> +3V) signal on serial pin #5 rejects coins
 
-([datasheet](https://github.com/DB375237/salvaduino/blob/master/datasheets/6CoinAcc.pdf))
+To provide users a visual clue that coins are rejected, digital pin 4 is connected also to a 3mm red LED via a 180Ω 1/4W resistor.
 
 ## Connections
 Arduino Pin| Function | Related code
