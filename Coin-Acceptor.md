@@ -9,6 +9,8 @@ Switch| Function| Value
 3 | Interface (serial/parallel)| ON - RS232
 4 | Coin Reject | ON - a high level (> +3V) signal on serial pin #5 rejects coins
 
+([datasheet](https://github.com/DB375237/salvaduino/blob/master/datasheets/6CoinAcc.pdf))
+
 ## Connections
 Arduino Pin| Function | Related code
 :---: | :---: | ---
