@@ -32,7 +32,10 @@ A 1KΩ resistor was chosen to ensure the transistor is always saturated.
 Device|Pin| Function | Related code
 :---: |:---: | :---: | ---
 Arduino|D5|lock release| <ul><li>[SolenoidLock Library - SolenoidLock.cpp](https://github.com/DB375237/salvaduino/blob/master/libraries/SolenoidLock_1.0/SolenoidLock.cpp)</li><li>[salvaduino.ino](https://github.com/DB375237/salvaduino/blob/master/salvaduino.ino)</li></ul>
-
+12V to 5V Adapter|J2-1|+12V|-
+12V to 5V Adapter|J2-2|GND|-
+Solenoid Lock|Red Wire|+12V|-|-
+Solenoid Lock|Black Wire|Lock GND|-
 
 (next - [RFID Reader & Voltage Level Translator](../wiki/RFID-Reader-&-Voltage-Level-Translator))
 
