@@ -16,3 +16,5 @@ Arduino Pin| Function | Related code
 :---: | :---: | ---
 D0|UART - RX| [CoinAcceptor Library - CoinAcceptor.cpp](https://github.com/DB375237/salvaduino/blob/master/libraries/CoinAcceptor_1.0/CoinAcceptor.cpp)
 D4 | Coin Reject| [salvaduino.ino](https://github.com/DB375237/salvaduino/blob/master/salvaduino.ino)
+
+(next - [Solenoid Lock & Driver](../wiki/Solenoid-Lock-&-Driver))
