@@ -34,5 +34,5 @@ Device|Pin| Function | Related code
 Arduino|D5|lock release| <ul><li>[SolenoidLock Library - SolenoidLock.cpp](https://github.com/DB375237/salvaduino/blob/master/libraries/SolenoidLock_1.0/SolenoidLock.cpp)</li><li>[salvaduino.ino](https://github.com/DB375237/salvaduino/blob/master/salvaduino.ino)</li></ul>
 
 
-(next - [Solenoid Lock & Driver](../wiki/Solenoid-Lock-&-Driver))
+(next - [RFID Reader & Voltage Level Translator](../wiki/RFID-Reader-&-Voltage-Level-Translator))
 
