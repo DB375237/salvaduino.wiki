@@ -25,6 +25,7 @@ Note 2: the estimate takes into account the current used by:
 - the ultrasonic sensor;
 ```
 ```
-Note 3: 12V peripherals are connected to the 12V to 5V adapter because it implements a reverse voltage protection.
+Note 3: 12V peripherals are connected to the 12V to 5V adapter
+because it implements a reverse voltage protection.
 ```
 (next - [Power Supply: 12V DC to 5V DC](../wiki/Power-Supply:-12V-DC-to-5V-DC))
