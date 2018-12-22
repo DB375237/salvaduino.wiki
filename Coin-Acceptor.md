@@ -2,10 +2,12 @@ Information about the coin acceptor can be found [here](https://www.sparkfun.com
 
 Guidance about how to set up the coin acceptor can be found [here](https://github.com/sparkfun/HaterMatic/wiki/Setting-up-the-coin-acceptor).
 
-Device| Voltage | Current
---- | :---: | :---:
-Ultrasonic sensor | 5V | 15mA
-LCD display | 5V | 100mA (backlight ON)
+## Configuration (DIP Switch)
+
+Switch| Function| Value
+:---: | :---: | :---:
+3 | Interface (serial/parallel)| ON - RS232
+4 | Coin Reject | ON - a high level (> +3V) signal on serial pin #5 rejects coins
 
 ## Connections
 Arduino Pin| Function | Related code
