@@ -23,7 +23,4 @@ The firmware for the money box was written in Arduino 1.8.7.
 * code can be found [here](https://github.com/DB375237/salvaduino);
 * Arduino IDE can be found [here](https://www.arduino.cc/en/Main/Software);
 
-### License Information
-The project hardware and software are released under CC0 1.0 Universal.
-
 (next - [Block Diagram](../wiki/Block-Diagram))
