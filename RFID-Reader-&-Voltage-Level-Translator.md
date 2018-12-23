@@ -1,5 +1,5 @@
 ![RFID Reader](https://github.com/DB375237/salvaduino/blob/master/documents/rfid.png)
-Coin access is possible by means of a RFID key fob. An MFRC522 ([datasheet](https://github.com/DB375237/salvaduino/blob/master/datasheets/MFRC522.pdf)) based reader is used to recognize two RFID tags: a user tag (used to access coins) and a master tag (used to associate a user tag to the money box). The RFID reader uses the SPI protocol.
+Coin access is possible by means of a RFID key fob. An MFRC522 ([datasheet](https://github.com/DB375237/salvaduino/blob/master/datasheets/MFRC522.pdf)) based reader is used to recognize two RFID tags: a user tag (used to access coins) and a master tag (used to associate a user tag to the money box). The RFID reader uses the [SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface) protocol.
 
 ## Connections
 Arduino Pin| Function
