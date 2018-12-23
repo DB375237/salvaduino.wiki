@@ -19,4 +19,4 @@ With this arrangement, the microcontroller and the 5V peripherals have separated
 ## Schematic
 ![12V DC to 5V DC - Schematic](https://github.com/DB375237/salvaduino/blob/master/documents/salvaduino-12-5-schematic.png)
 
-(next - [Coin Acceptor](../wiki/Coin-Acceptor))
+(next - [Coin Acceptor](../wiki/Arduino-UNO-(rev.-1)-&-Screw-Terminal-Adapter))
