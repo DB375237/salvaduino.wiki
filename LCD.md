@@ -4,4 +4,10 @@ LCD displays are infamous for being data lines hungry (at least 6 in 4-bit mode)
 
 ![LCD](https://github.com/DB375237/salvaduino/blob/master/documents/I2C-backpack.png)
 
+## Connections
+Arduino Pin| Function
+:---: | :---:
+D11|RFID reader - MOSI
+D12|RFID reader - MISO
+
 (next [Ultrasonic Sensor](../wiki/Ultrasonic-Sensor))
