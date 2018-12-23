@@ -22,4 +22,4 @@ Two (very) basic libraries have been developed to abstract buttons/switchs and b
 Note: the button library implements debouncing logic.
 ```
 
-(next - [Appendix A: State Machine](../wiki/Appendix-A:-State-Machine))
+(next - [Appendix A: Parts Used](../wiki/Appendix-A:-Parts-Used))
