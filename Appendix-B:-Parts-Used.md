@@ -16,3 +16,4 @@
 * #1 BDX53 NPN Darlington Transistor;
 * #1 1N4007 diode;
 * #1 5V & 12V DC power supply;
+* #1 230AC - 12V DC power supply;
