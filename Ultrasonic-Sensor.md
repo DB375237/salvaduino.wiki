@@ -8,8 +8,8 @@ Note: the effectiveness of this choice is yet to be proved.
 ## Connections
 Arduino Pin| Function
 :---: | :---:
-D0|USART - RX
-D4 | Coin Reject
+D7|ultrasonic sensor (TRIG)
+D8 |ultrasonic sensor (ECHO)
 
 ## Library
 A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/CoinAcceptor_1.0) has been developed to abstract coin acceptor behaviour.
