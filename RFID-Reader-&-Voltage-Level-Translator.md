@@ -1,5 +1,6 @@
-Device| Voltage 
- :---: | :---:
-Coin Acceptor | 12V
+![RFID Reader](https://github.com/DB375237/salvaduino/blob/master/documents/rfid.png)
+
+
+![Voltage Level Translator](https://github.com/DB375237/salvaduino/blob/master/documents/voltage-level-translator.png)
 
 (next - [LCD & Ultrasonic-Sensor](../wiki/LCD-&-Ultrasonic-Sensor))
