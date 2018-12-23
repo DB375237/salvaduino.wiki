@@ -15,8 +15,8 @@ D3|passive buzzer
 
 ## Library
 Two (very) basic libraries have been developed to abstract buttons/switchs and buzzer behaviour.<br />
-[Button_1.0](https://github.com/DB375237/salvaduino/blob/master/libraries/Button_1.0)<br />
-[Beeper_1.0](https://github.com/DB375237/salvaduino/blob/master/libraries/Beeper_1.0)
+* [Button_1.0](https://github.com/DB375237/salvaduino/blob/master/libraries/Button_1.0)<br />
+* [Beeper_1.0](https://github.com/DB375237/salvaduino/blob/master/libraries/Beeper_1.0)
 
 ```
 Note: the button library implements debouncing logic.
