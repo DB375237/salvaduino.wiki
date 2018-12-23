@@ -26,7 +26,7 @@ Pin| I/O | Description
 1| - | (not used)
 2| - | (not used)
 3| OUT | PWM to passive buzzer
-4| - | (not used)
+4| OUT | to coin acceptor (reject coins signal)
 5| - | (not used)
 6| - | (not used)
 7| - | (not used)
