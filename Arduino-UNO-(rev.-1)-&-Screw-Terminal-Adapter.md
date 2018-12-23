@@ -15,7 +15,7 @@ A4| OUT | data line (SDA) for I2C communication with LCD display
 A5| OUT | clock line (SCL) for I2C communication with LCD display
 
 ```
-Note: the project doesn't make use of any analog feature. A0, A1 and A2 are used as digital input pins
+Note: the project doesn't make use of any analog feature. A0, A1 and A2 are used as digital input pins <br />
 and are configured to use internal pullups).
 ```
 
@@ -25,7 +25,7 @@ Pin| I/O | Description
 0| IN | USART RX from coin acceptor
 1| - | (not used)
 2| - | (not used)
-3| - | (not used)
+3| OUT | PWM to passive buzzer
 4| - | (not used)
 5| - | (not used)
 6| - | (not used)
