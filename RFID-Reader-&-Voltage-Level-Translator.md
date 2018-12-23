@@ -17,6 +17,10 @@ A 5.5V to 3.3V voltage level translator is used.
 
 ![Voltage Level Translator](https://github.com/DB375237/salvaduino/blob/master/documents/voltage-level-translator.png)
 
+```
+Note: the voltage level translator provides only 4 lines while the RFID reader requires an additional 5th line.
+```
+
 ## Library
 Library for Mifare RC522 Devices (miguelbalboa) - https://github.com/miguelbalboa/rfid
 
