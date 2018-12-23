@@ -3,12 +3,12 @@ Coin access is possible by means of a RFID key fob. An MFRC522 ([datasheet](http
 
 ## Connections
 Arduino Pin| Function
-:---: | :---: | ---
-D9|RFID reader - reset pin
-D10|FID reader - (SPI Slave Select)
-D11|RFID reader - (SPI MOSI)
-D12|RFID reader - (SPI MISO)
-D13|RFID reader - (SPI clock)
+:---: | :---:
+D9|RFID reader - RST
+D10|FID reader - NSS (SPI Slave Select)
+D11|RFID reader - MOSI
+D12|RFID reader - MISO
+D13|RFID reader - SCK (SPI clock)
 
 ```
 Note: Contrary to popular belief, the MFRC522 is not a 5V tolerant device.
@@ -16,5 +16,8 @@ A 5.5V to 3.3V voltage level translator is used.
 ```
 
 ![Voltage Level Translator](https://github.com/DB375237/salvaduino/blob/master/documents/voltage-level-translator.png)
+
+## Library
+A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/SolenoidLock_1.0) has been developed to abstract solenoid lock behaviour.
 
 (next - [LCD & Ultrasonic-Sensor](../wiki/LCD-&-Ultrasonic-Sensor))
