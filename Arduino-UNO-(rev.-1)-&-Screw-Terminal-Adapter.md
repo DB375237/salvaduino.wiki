@@ -32,7 +32,7 @@ Pin| I/O | Description
 7| OUT | to ultrasonic sensor (TRIG)
 8| IN | to ultrasonic sensor (ECHO)
 9| OUT | to RFID reader - reset pin
-10| OUT | to RFID reader - Slave Select pin for SPI
+10| OUT | to RFID reader - (SPI Slave Select)
 11| OUT | to RFID reader -  (SPI MOSI)
 12| IN | to RFID reader -  (SPI MISO)
 13| OUT | to RFID reader - (SPI clock)
