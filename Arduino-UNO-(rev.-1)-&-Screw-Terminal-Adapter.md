@@ -14,24 +14,27 @@ A3| - | (not used)
 A4| OUT | data line (SDA) for I2C communication with LCD display
 A5| OUT | clock line (SCL) for I2C communication with LCD display
 
-(the project doesn't make use of any analog feature. A0, A1 and A2 are used as digital input pins and are configured to use internal pullups).
+```
+Note: the project doesn't make use of any analog feature. A0, A1 and A2 are used as digital input pins
+and are configured to use internal pullups).
+```
 
 ### Digital Pins
 Pin| I/O | Description
 :---: | :---: | :---:
-0| IN | from coin container microswitch
-1| IN | from amount reset pushbutton
-2| IN | from door microswitch
+0| IN | USART RX from coin acceptor
+1| - | (not used)
+2| - | (not used)
 3| - | (not used)
-4| OUT | data line (SDA) for I2C communication with LCD display
-5| OUT | clock line (SCL) for I2C communication with LCD display
-6| IN | from coin container microswitch
-7| IN | from amount reset pushbutton
-8| IN | from door microswitch
-9| IN | from coin container microswitch
-10| IN | from coin container microswitch
-11| IN | from amount reset pushbutton
-12| IN | from door microswitch
+4| - | (not used)
+5| - | (not used)
+6| - | (not used)
+7| - | (not used)
+8| - | (not used)
+9| - | (not used)
+10| - | (not used)
+11| - | (not used)
+12| - | (not used)
 13| - | (not used)
 
 (next - [Coin Acceptor](../wiki/Coin-Acceptor))
