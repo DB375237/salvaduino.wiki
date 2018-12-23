@@ -18,6 +18,6 @@ A 5.5V to 3.3V voltage level translator is used.
 ![Voltage Level Translator](https://github.com/DB375237/salvaduino/blob/master/documents/voltage-level-translator.png)
 
 ## Library
-A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/SolenoidLock_1.0) has been developed to abstract solenoid lock behaviour.
+Library for Mifare RC522 Devices (miguelbalboa) - https://github.com/miguelbalboa/rfid
 
 (next - [LCD & Ultrasonic-Sensor](../wiki/LCD-&-Ultrasonic-Sensor))
