@@ -6,6 +6,7 @@
 6. [Coin Acceptor](../wiki/Coin-Acceptor)
 7. [Solenoid Lock & Driver](../wiki/Solenoid-Lock-&-Driver)
 8. [RFID Reader & Voltage Level Translator](../wiki/RFID-Reader-&-Voltage-Level-Translator)
+9. RFID-Reader-&-Voltage-Level-Translator
 9. [Appendix A: State Machine](../wiki)
 10. [Appendix B: Parts Used](../wiki/Appendix-B:-Parts-Used)
     
