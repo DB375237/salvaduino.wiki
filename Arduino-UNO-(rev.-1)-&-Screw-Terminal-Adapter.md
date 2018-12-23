@@ -1,7 +1,7 @@
 ![Arduino UNO](https://github.com/DB375237/salvaduino/blob/master/documents/arduino.png)
 
-There is nothing to say about Arduino that hasn't already been said.<br/>
-The Atmega328 was deemed adequate for the task. While the Arduino UNO board was used, any 5V/16MHz Arduino can be used.
+There is nothing to say about [Arduino](https://www.arduino.cc/) that hasn't already been said!<br/>
+This project makes use of a genuine Arduino UNO board (the Atmega328 microcontroller was deemed adequate for the task), but any 5V/16MHz Arduino can be used as well.
 
 ## Connections
 ### Analog Pins
