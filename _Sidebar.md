@@ -8,8 +8,8 @@
 8. [RFID Reader & Voltage Level Translator](../wiki/RFID-Reader-&-Voltage-Level-Translator)
 9. [LCD](../wiki/LCD)
 10. [Ultrasonic Sensor](../wiki/Ultrasonic-Sensor)
-10. [Appendix A: State Machine](../wiki)
-11. [Appendix B: Parts Used](../wiki/Appendix-B:-Parts-Used)
+11. [Appendix A: State Machine](../wiki)
+12. [Appendix B: Parts Used](../wiki/Appendix-B:-Parts-Used)
     
     
     
