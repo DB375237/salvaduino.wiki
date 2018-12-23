@@ -1,5 +1,5 @@
 ![Arduino UNO](https://github.com/DB375237/salvaduino/blob/master/documents/arduino.png)
 
-There is nothing to say about Arduino that hasn't alredy been said.
+There is nothing to say about Arduino that hasn't already been said.
 
 (next - [Coin Acceptor](../wiki/Coin-Acceptor))
