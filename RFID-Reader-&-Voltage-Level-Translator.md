@@ -11,7 +11,7 @@ D12|RFID reader - MISO
 D13|RFID reader - SCK (SPI clock)
 
 ```
-Note: Contrary to popular belief, the MFRC522 is not a 5V tolerant device.
+Note: the MFRC522 is not a 5V tolerant device.
 A 5.5V to 3.3V voltage level translator is used.
 ```
 
