@@ -12,6 +12,6 @@ D7|ultrasonic sensor (TRIG)
 D8 |ultrasonic sensor (ECHO)
 
 ## Library
-A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/CoinAcceptor_1.0) has been developed to abstract coin acceptor behaviour.
+A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/UltrasonicSensor_1.0) has been developed to abstract ultrasonic sensor behaviour.
 
 (next [Other Devices](../wiki/Other-Devices))
