@@ -7,7 +7,7 @@ LCD displays are infamous for being data lines hungry (at least 6 in 4-bit mode)
 ## Connections
 Arduino Pin| Function
 :---: | :---:
-D11|RFID reader - MOSI
-D12|RFID reader - MISO
+A4|SDA for I2C communication with LCD display
+A5|SCL for I2C communication with LCD display
 
 (next [Ultrasonic Sensor](../wiki/Ultrasonic-Sensor))
