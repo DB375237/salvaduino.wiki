@@ -5,7 +5,7 @@ Coin access is possible by means of a RFID key fob. An MFRC522 ([datasheet](http
 Arduino Pin| Function
 :---: | :---:
 D9|RFID reader - RST
-D10|FID reader - NSS (SPI Slave Select)
+D10|RFID reader - NSS (SPI Slave Select)
 D11|RFID reader - MOSI
 D12|RFID reader - MISO
 D13|RFID reader - SCK (SPI clock)
