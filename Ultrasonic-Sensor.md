@@ -5,5 +5,13 @@ Note: the effectiveness of this choice is yet to be proved.
 ```
 ![HC-SR04](https://github.com/DB375237/salvaduino/blob/master/documents/HC-SR04-2.png)
 
+## Connections
+Arduino Pin| Function
+:---: | :---:
+D0|USART - RX
+D4 | Coin Reject
+
+## Library
+A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/CoinAcceptor_1.0) has been developed to abstract coin acceptor behaviour.
 
 (next [Other Devices](../wiki/Other-Devices))
