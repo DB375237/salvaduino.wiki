@@ -1,8 +1,9 @@
 ![HC-SR04](https://github.com/DB375237/salvaduino/blob/master/documents/HC-SR04.png)
 The money box monitors available space in the coin container via an [ultrasonic sensor](https://www.futurashop.it/misuratore-distanza-ultrasuoni-2-450-cm-2846-misdist04).
-![HC-SR04](https://github.com/DB375237/salvaduino/blob/master/documents/HC-SR04-2.png)
 ```
 Note: the effectiveness of this choice is yet to be proved.
 ```
+![HC-SR04](https://github.com/DB375237/salvaduino/blob/master/documents/HC-SR04-2.png)
+
 
 (next [Other Devices](../wiki/Other-Devices))
