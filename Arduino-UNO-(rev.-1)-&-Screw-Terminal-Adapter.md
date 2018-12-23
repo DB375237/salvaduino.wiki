@@ -29,12 +29,12 @@ Pin| I/O | Description
 4| OUT | to coin acceptor (reject coins signal & 3mm red LED)
 5| OUT | to solenoid lock driver
 6| - | (not used)
-7| - | (not used)
-8| - | (not used)
-9| - | (not used)
-10| - | (not used)
-11| - | (not used)
-12| - | (not used)
-13| - | (not used)
+7| OUT | to ultrasonic sensor (TRIG)
+8| IN | to ultrasonic sensor (ECHO)
+9| OUT | to RFID reader - reset pin
+10| OUT | to RFID reader - Slave Select pin for SPI
+11| OUT | to RFID reader -  (SPI MOSI)
+12| IN | to RFID reader -  (SPI MISO)
+13| OUT | to RFID reader - (SPI clock)
 
 (next - [Coin Acceptor](../wiki/Coin-Acceptor))
