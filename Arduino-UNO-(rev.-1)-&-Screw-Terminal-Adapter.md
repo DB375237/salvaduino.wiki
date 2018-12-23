@@ -15,7 +15,8 @@ A4| OUT | data line (SDA) for I2C communication with LCD display
 A5| OUT | clock line (SCL) for I2C communication with LCD display
 
 ```
-Note: the project doesn't make use of any analog feature. A0, A1 and A2 are used<br />as digital input pins and are configured to use internal pullups).
+Note: the project doesn't make use of any analog feature. A0, A1 and A2 are used
+as digital input pins and are configured to use internal pullups).
 ```
 
 ### Digital Pins
