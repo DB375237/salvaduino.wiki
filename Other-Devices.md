@@ -19,7 +19,7 @@ Two (very) basic libraries have been developed to abstract buttons/switchs and b
 [Beeper_1.0](https://github.com/DB375237/salvaduino/blob/master/libraries/Beeper_1.0)
 
 ```
-Note: [button](https://github.com/DB375237/salvaduino/blob/master/libraries/Button_1.0) library implements debouncing logic.
+Note: the button library implements debouncing logic.
 ```
 
 (next - [Appendix A: State Machine](../wiki/Appendix-A:-State-Machine))
