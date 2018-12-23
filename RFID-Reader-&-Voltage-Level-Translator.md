@@ -1,3 +1,3 @@
 sdas
 
-(next - [Solenoid Lock & Driver](../wiki/Solenoid-Lock-&-Driver))
+(next - [LCD & Ultrasonic-Sensor](../wiki/LCD-&-Ultrasonic-Sensor))
