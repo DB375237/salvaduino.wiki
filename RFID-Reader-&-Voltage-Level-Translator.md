@@ -2,11 +2,18 @@
 Coin access is possible by means of a RFID key fob. An MFRC522 ([datasheet](https://github.com/DB375237/salvaduino/blob/master/datasheets/MFRC522.pdf)) based reader is used to recognize two RFID tags: a user tag (used to access coins) and a master tag (used to associate a user tag to the money box).
 
 ## Connections
-Arduino Pin| Function | Related code
+Arduino Pin| Function
 :---: | :---: | ---
-D0|USART - RX| [CoinAcceptor Library - CoinAcceptor.cpp](https://github.com/DB375237/salvaduino/blob/master/libraries/CoinAcceptor_1.0/CoinAcceptor.cpp)
-D4 | Coin Reject| [salvaduino.ino](https://github.com/DB375237/salvaduino/blob/master/salvaduino.ino)
+D9|RFID reader - reset pin
+D10|FID reader - (SPI Slave Select)
+D11|RFID reader - (SPI MOSI)
+D12|RFID reader - (SPI MISO)
+D13|RFID reader - (SPI clock)
 
+```
+Note: Contrary to popular belief, the MFRC522 is not a 5V tolerant device.
+A 5.5V to 3.3V voltage level translator is used.
+```
 
 ![Voltage Level Translator](https://github.com/DB375237/salvaduino/blob/master/documents/voltage-level-translator.png)
 
