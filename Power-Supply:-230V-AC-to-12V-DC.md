@@ -12,7 +12,8 @@ Arduino UNO | 12V (see note 1) | &lt; 500mA (see note 2)
 Note 1: strictly speaking, the Arduino UNO board is not a 12V device
 as it can also be powered by a 5V voltage source.
 The choice to power the Arduino with a 12V voltage (via the Vin socket)
-is to separate the 5V for the Atmega328 microcontroller from 5V lines to:
+is to separate the 5V line (provided by the regulator on the Arduino board)
+for the Atmega328 microcontroller from 5V lines to:
 - ultrasonic sensor;
 - LCD display;
 ```
