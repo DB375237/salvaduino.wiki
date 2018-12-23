@@ -1,5 +1,4 @@
-![RFID Reader](https://github.com/DB375237/salvaduino/blob/master/documents/rfid.png | width=100)
-
+<img alt="RFID Reader" src="https://github.com/DB375237/salvaduino/blob/master/documents/rfid.png" height="600"/>
 
 ![Voltage Level Translator](https://github.com/DB375237/salvaduino/blob/master/documents/voltage-level-translator.png)
 
