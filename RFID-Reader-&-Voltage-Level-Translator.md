@@ -26,4 +26,4 @@ is used.
 ## Library
 Library for Mifare RC522 Devices (miguelbalboa) - https://github.com/miguelbalboa/rfid
 
-(next - [LCD & Ultrasonic-Sensor](../wiki/LCD-&-Ultrasonic-Sensor))
+(next - [LCD](../wiki/LCD))
