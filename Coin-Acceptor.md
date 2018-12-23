@@ -22,9 +22,12 @@ C2 | 2| 1 EUR
 C3 | 4| 2 EUR
 
 ## Connections
-Arduino Pin| Function | Related code
-:---: | :---: | ---
-D0|USART - RX| [CoinAcceptor Library - CoinAcceptor.cpp](https://github.com/DB375237/salvaduino/blob/master/libraries/CoinAcceptor_1.0/CoinAcceptor.cpp)
-D4 | Coin Reject| [salvaduino.ino](https://github.com/DB375237/salvaduino/blob/master/salvaduino.ino)
+Arduino Pin| Function
+:---: | :---:
+D0|USART - RX
+D4 | Coin Reject
+
+## Library
+A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/CoinAcceptor_1.0) has been developed to abstract coin acceptor behaviour.
 
 (next - [Solenoid Lock & Driver](../wiki/Solenoid-Lock-&-Driver))
