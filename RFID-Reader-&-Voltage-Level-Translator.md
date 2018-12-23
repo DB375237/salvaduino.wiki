@@ -19,7 +19,7 @@ A 5.5V to 3.3V voltage level translator is used.
 
 ```
 Note: the voltage level translator provides only 4 lines while the RFID reader
-requires an additional 5th line. For the reset line, a 1K5+ 3K3 resistor divider
+requires an additional 5th line. For the reset line, a 1K5 + 3K3 resistor divider
 is used.
 ```
 
