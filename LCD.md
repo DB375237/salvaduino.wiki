@@ -10,4 +10,7 @@ Arduino Pin| Function
 A4|SDA for I2C communication with LCD display
 A5|SCL for I2C communication with LCD display
 
+## Library
+NewLiquidCrystal Library for I2C LCD (F. Malpartida) - https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home
+
 (next [Ultrasonic Sensor](../wiki/Ultrasonic-Sensor))
