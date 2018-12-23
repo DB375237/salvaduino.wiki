@@ -4,6 +4,7 @@ The money box monitors available space in the coin container via an [ultrasonic 
 Note: the effectiveness of this choice is yet to be proved.
 ```
 ![HC-SR04](https://github.com/DB375237/salvaduino/blob/master/documents/HC-SR04-2.png)
+(retrieved from Internet)
 
 ## Connections
 Arduino Pin| Function
