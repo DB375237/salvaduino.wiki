@@ -12,7 +12,8 @@ D13|RFID reader - SCK (SPI clock)
 
 ```
 Note: the MFRC522 is not a 5V tolerant device.
-A 5.5V to 3.3V voltage level translator is used.
+It's powered by the 3.3V line from the Arduino UNO.
+In addition, a 5.5V to 3.3V voltage level translator is used.
 ```
 
 ![Voltage Level Translator](https://github.com/DB375237/salvaduino/blob/master/documents/voltage-level-translator.png)
