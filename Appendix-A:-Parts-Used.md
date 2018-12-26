@@ -17,3 +17,5 @@
 * #1 1N4007 diode;
 * #1 5V & 12V DC power supply;
 * #1 230AC - 12V DC power supply;
+
+(next - [Appendix B: State Machine](../wiki/Appendix-B:-Parts-Used))
