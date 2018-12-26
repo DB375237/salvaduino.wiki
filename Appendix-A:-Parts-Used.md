@@ -18,4 +18,4 @@
 * #1 5V & 12V DC power supply;
 * #1 230AC - 12V DC power supply;
 
-(next - [Appendix B: State Machine](../wiki/Appendix-B:-Parts-Used))
+(next - [Appendix B: State Machine](../wiki/Appendix-B:-State-Machine))
