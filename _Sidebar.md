@@ -10,6 +10,7 @@
 10. [Ultrasonic Sensor](../wiki/Ultrasonic-Sensor)
 11. [Other Devices](../wiki/Other-devices)
 12. [Appendix A: Parts Used](../wiki/Appendix-A:-Parts-Used)
+13. [Appendix B: State Machine](../wiki/Appendix-B:-State-Machine)
     
     
     
