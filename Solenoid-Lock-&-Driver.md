@@ -29,13 +29,9 @@ A 1KΩ resistor was chosen to ensure the transistor is always saturated.
 ![Solenoid Lock Driver Schematic](https://github.com/DB375237/salvaduino/blob/master/documents/salvaduino-solenoid-driver-schematic.png)
 
 ## Connections
-Device|Pin| Function
-:---: |:---: | :---:
-Arduino|D5|lock release
-12V to 5V Adapter|J2-1|+12V
-12V to 5V Adapter|J2-2|GND
-Solenoid Lock|Red Wire|+12V
-Solenoid Lock|Black Wire|Lock GND
+Arduino Pin| Function
+:---: | :---:
+D5|lock release
 
 ## Library
 A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/SolenoidLock_1.0) has been developed to abstract solenoid lock behaviour.
