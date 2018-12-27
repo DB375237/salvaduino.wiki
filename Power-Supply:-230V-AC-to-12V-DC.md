@@ -5,7 +5,7 @@ Device| Voltage | Current
 --- | :---: | :---:
 Coin Acceptor | 12V | 450mA (at instant of collection)
 Solenoid | 12V | 650mA
-Arduino UNO | 12V (see note 1) | &lt; 100mA (see note 2)
+Arduino UNO | 12V (see note 1) | &lt; 50mA (see note 2)
 Ultrasonic sensor | 5V | 15mA
 LCD display | 5V | 100mA (backlight ON)
 RFID Reader | 3.3V | 30mA
