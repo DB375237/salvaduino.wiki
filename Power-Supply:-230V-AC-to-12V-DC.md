@@ -9,7 +9,6 @@ Arduino UNO | 12V (see note 1) | &lt; 100mA (see note 2)
 Ultrasonic sensor | 5V | 15mA
 LCD display | 5V | 100mA (backlight ON)
 RFID Reader | 3.3V | 30mA
-12V DC to 5V DC adapter | 12V | [&lt; 120mA](../wiki/Power-Supply:-12V-DC-to-5V-DC)
 
 Since, by construction, the coin acceptor and the solenoid (the two most power-hungry devices) will never be activated at the same time, any device capable of providing a 1 A current (@12V) will be OK.
 
