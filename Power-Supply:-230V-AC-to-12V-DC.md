@@ -25,7 +25,6 @@ for the Atmega328 microcontroller from 5V lines to:
 Note 2: the estimate takes into account the current used by:
 - the Atmega328 microcontroller (20mA);
 - the reject coin LED - powered by pin D4 (20mA);
-- the RFID reader - powered from the 3.3V voltage output on the board (30mA);
 ```
 ```
 Note 3: 12V peripherals are connected to the 12V to 5V adapter
