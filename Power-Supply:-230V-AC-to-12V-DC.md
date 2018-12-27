@@ -12,6 +12,8 @@ RFID Reader | 3.3V | 30mA
 
 Since, by construction, the coin acceptor and the solenoid (the two most power-hungry devices) will never be activated at the same time, any device capable of providing a 1 A current (@12V) will be OK.
 
+All devices are powered via the 12V to 5V adapter.
+
 ```
 Note 1: strictly speaking, the Arduino UNO board is not a 12V device
 as it can also be powered by a 5V voltage source.
@@ -26,7 +28,5 @@ Note 2: the estimate takes into account the current used by:
 - the Atmega328 microcontroller (20mA);
 - the reject coin LED - powered by pin D4 (20mA);
 ```
-```
-Note 3: all devices are connected to the 12V to 5V adapter.
-```
+
 (next - [Power Supply: 12V DC to 5V DC](../wiki/Power-Supply:-12V-DC-to-5V-DC))
