@@ -9,7 +9,8 @@ D10|RFID reader - NSS (SPI Slave Select)
 D11|RFID reader - MOSI
 D12|RFID reader - MISO
 D13|RFID reader - SCK (SPI clock)
-3.3V| 3.3V voltage source
+5V| 5V voltage source to voltage translator
+3.3V| 3.3V voltage source to RFID Reader
 
 The MFRC522 is a 3.3V voltage device (it's not 5V tolerant) and it's powered by the 3.3V line from the Arduino UNO.
 In addition, a 5.5V to 3.3V voltage level translator was used.
