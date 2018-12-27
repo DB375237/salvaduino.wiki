@@ -23,8 +23,6 @@ Note 2: the estimate takes into account the current used by:
 - the Atmega328 microcontroller;
 - the LED (powered by pin D4);
 - the RFID reader (powered from the 3.3V voltage output on the board);
-- the LCD;
-- the ultrasonic sensor;
 ```
 ```
 Note 3: 12V peripherals are connected to the 12V to 5V adapter
