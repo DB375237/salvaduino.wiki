@@ -1,5 +1,8 @@
 ![12V DC to 5V DC](https://github.com/DB375237/salvaduino/blob/master/documents/salvaduino-12-5.png)
-The main purpose of this power supply is to convert the 12V DC (from [the 230V-AC-to-12V-DC power adapter](../wiki/Power-Supply:-230V-AC-to-12V-DC)) to the 5V DC required by the LCD display and the ultrasonic sensor.
+The main purpose of this power supply is to:
+* ddfgfdg;
+* to convert the 12V DC (from [the 230V-AC-to-12V-DC power adapter](../wiki/Power-Supply:-230V-AC-to-12V-DC)) to the 5V DC required by the LCD display and the ultrasonic sensor.
+
 Any 12V to 5V step down voltage converter capable of providing a few hundreds of mA will be OK:
 
 Device| Voltage | Current
