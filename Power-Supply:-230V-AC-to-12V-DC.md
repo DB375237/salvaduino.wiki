@@ -1,5 +1,5 @@
 ![230V AC - 12V DC 1A](https://github.com/DB375237/salvaduino/blob/master/documents/salvaduino-230-12.png)
-The purpose of this power supply is to convert the mains voltage (230V AC in Italy) to the DC voltage source required by all devices in the money box.
+The purpose of this power supply is to convert the mains voltage (230V AC in Italy) to the DC voltage sources required by the devices in the money box.
 
 Device| Voltage | Current
 --- | :---: | :---:
