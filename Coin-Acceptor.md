@@ -13,7 +13,7 @@ Switch| Function| Value
 4 | Coin Reject | ON - a high level (> +3V) signal on serial pin #5 rejects coins
 
 ```
-Note: the documentation calls RS232 what is actually a TTL USART.
+Note: the documentation calls 'RS-232' what is actually a 5V TTL USART.
 ```
 
 To provide users a visual clue that coins are rejected, digital pin 4 is connected also to a 3mm red LED via a 180Ω 1/4W resistor.
