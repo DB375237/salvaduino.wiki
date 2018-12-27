@@ -18,7 +18,7 @@ Following the procedure described at the link provided above, with the formula I
 ```
 650mA (solenoid current) / 750 (transistor min. hFE) = 0.8mA.
 ```
-The required transistor base minimum resistance has been determined in 3.6KΩ.
+The required transistor base minimum resistance has been determined in 3.6KΩ (maximum).
 ```
 5V (Arduino pin voltage) - 1.4V (Vbe darlington - 2x 0.7V) = 3.6V
 3.6V/1mA = 3.6KΩ.
