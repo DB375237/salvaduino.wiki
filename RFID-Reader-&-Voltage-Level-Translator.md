@@ -25,7 +25,8 @@ requires an additional 5th line. For the reset line, a 1K5 + 3K3 resistor divide
 was used.
 ```
 ```
-Note 2: IRQ (interrupt) pin on RFID reader is not used. Polling is used to read RFDI card.
+Note 2: IRQ (interrupt) pin on RFID reader is not used.
+Polling is used to read RFDI card.
 ```
 
 ## Library
