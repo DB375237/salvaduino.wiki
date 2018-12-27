@@ -12,7 +12,7 @@ A4|SDA for I2C communication with LCD display
 A5|SCL for I2C communication with LCD display
 
 ## Library
-NewLiquidCrystal Library for I2C LCD (F. Malpartida)<br />https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home<br />
-[Arduino Wire Library] (https://www.arduino.cc/en/Reference/Wire)
+* NewLiquidCrystal Library for I2C LCD (F. Malpartida)<br />https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home
+* [Arduino Wire Library](https://www.arduino.cc/en/Reference/Wire)
 
 (next [Ultrasonic Sensor](../wiki/Ultrasonic-Sensor))
