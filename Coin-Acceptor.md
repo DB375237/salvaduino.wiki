@@ -9,8 +9,12 @@ Guidance about how to set up the coin acceptor can be found [here](https://githu
 
 Switch| Function| Value
 :---: | :---: | :---:
-3 | Interface (serial/parallel)| ON - RS232
+3 | Interface (serial/parallel)| ON - RS232 (see note)
 4 | Coin Reject | ON - a high level (> +3V) signal on serial pin #5 rejects coins
+
+```
+Note: the documentation calls RS232 what is actually a TTL USART.
+```
 
 To provide users a visual clue that coins are rejected, digital pin 4 is connected also to a 3mm red LED via a 180Ω 1/4W resistor.
 
