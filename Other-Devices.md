@@ -13,6 +13,8 @@ A1|amount reset pushbutton
 A2|door microswitch
 D3|passive buzzer
 
+![Other Devices](https://github.com/DB375237/salvaduino/blob/master/documents/salvaduino-other-peripherals.png)
+
 ## Library
 Two (very) basic libraries have been developed to abstract buttons/switchs and buzzer behaviours.<br />
 * [Button_1.0](https://github.com/DB375237/salvaduino/blob/master/libraries/Button_1.0)<br />
