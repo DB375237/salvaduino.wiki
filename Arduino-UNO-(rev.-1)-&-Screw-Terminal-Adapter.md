@@ -30,11 +30,11 @@ Pin| I/O | Description
 5| OUT | to solenoid lock driver
 6| - | (not used)
 7| OUT | to ultrasonic sensor (TRIG)
-8| IN | to ultrasonic sensor (ECHO)
+8| IN | from ultrasonic sensor (ECHO)
 9| OUT | to RFID reader - reset pin
 10| OUT | to RFID reader - (SPI Slave Select)
 11| OUT | to RFID reader -  (SPI MOSI)
-12| IN | to RFID reader -  (SPI MISO)
+12| IN | from RFID reader -  (SPI MISO)
 13| OUT | to RFID reader - (SPI clock)
 
 ### Additional Hardware
