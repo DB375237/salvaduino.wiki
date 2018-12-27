@@ -7,7 +7,7 @@ Device| Voltage | Current
 Coin Acceptor | 12V | 450mA (at instant of collection)
 Solenoid | 12V | 650mA
 Arduino UNO | 12V (see note 1) | &lt; 500mA (see note 2)
-12V DC to 5V DC adapter | 12V | &lt; 120mA (see - [Power Supply: 12V DC to 5V DC](../wiki/Power-Supply:-12V-DC-to-5V-DC))
+12V DC to 5V DC adapter | 12V | [&lt; 120mA](../wiki/Power-Supply:-12V-DC-to-5V-DC))
 
 ```
 Note 1: strictly speaking, the Arduino UNO board is not a 12V device
