@@ -31,7 +31,7 @@ Arduino Pin| Function
 D0|USART - RX
 D4 | Coin Reject
 
-![](coin-acceptor-wiring.png)
+![Connections](https://github.com/DB375237/salvaduino/blob/master/documents/coin-acceptor-wiring.png)
 
 ## Library
 A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/CoinAcceptor_1.0) has been developed to abstract coin acceptor behaviour.
