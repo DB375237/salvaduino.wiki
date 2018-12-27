@@ -12,6 +12,8 @@ D13|RFID reader - SCK (SPI clock)
 5V| 5V voltage source to voltage translator
 3.3V| 3.3V voltage source to RFID Reader
 
+![RFID Reader](https://github.com/DB375237/salvaduino/blob/master/documents/salvaduino-rfid.png)
+
 The MFRC522 is a 3.3V voltage device (it's not 5V tolerant) and it's powered by the 3.3V line from the Arduino UNO.
 In addition, a [5.5V to 3.3V voltage level translator](https://www.futurashop.it/convertitore-di-livelli-logici-bidirezionale-7300-llconbi) was used.
 
