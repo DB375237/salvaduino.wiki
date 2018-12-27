@@ -38,6 +38,6 @@ Pin| I/O | Description
 13| OUT | to RFID reader - (SPI clock)
 
 ### Additional Hardware
-To make connections dependable, a [screw terminal](https://www.futurashop.it/morshield2) was used
+To make connections dependable, a [screw terminal](https://www.futurashop.it/morshield2) was used.
 
 (next - [Coin Acceptor](../wiki/Coin-Acceptor))
