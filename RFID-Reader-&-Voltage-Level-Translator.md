@@ -30,6 +30,7 @@ Polling is used to read RFDI card.
 ```
 
 ## Library
-Library for Mifare RC522 Devices (miguelbalboa) - https://github.com/miguelbalboa/rfid
+* Library for Mifare RC522 Devices (miguelbalboa) - https://github.com/miguelbalboa/rfid
+* [Arduino SPI Library](https://www.arduino.cc/en/Reference/SPI)
 
 (next - [LCD](../wiki/LCD))
