@@ -28,7 +28,7 @@ C3 | 4| 2 EUR
 ## Connections
 Arduino Pin| Function
 :---: | :---:
-D0|USART - RX
+D0|UART - RX
 D4 | Coin Reject
 
 ![Connections](https://github.com/DB375237/salvaduino/blob/master/documents/coin-acceptor-wiring.png)
