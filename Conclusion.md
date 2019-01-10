@@ -21,5 +21,7 @@ A few issues were identified:
 Since about 50% of the Arduino UNO power is still unused, creative makers may introduce new features:
 * turn off LCD backlight when room is dark;
 * require 4-eyes (e.g. master key and user key) to obtain the money (for undependable teenagers);
+* multi-tenancy (shared piggybank for brothers/sisters):
+* you name it;
 
 (next - [Appendix A: Parts Used](../wiki/Appendix-A:-Parts-Used))
