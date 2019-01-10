@@ -8,6 +8,8 @@ The money box:
 * recognizes the owner via an RFID key fob (a Master tag is provided to change user's tag - e.g. in case of loss);
 * secures the coin container via a solenoid lock;
 
+Money boxes (piggy banks) serve as a pedagogical device to teach the rudiments of thrift and savings to children.
+
 The money box ('salvadanaio' in italian) has been nicknamed, following an established tradition among makers, 'salvaduino'. 
 
 ![Salvaduino](https://github.com/DB375237/salvaduino/blob/master/documents/salvaduino.png)
