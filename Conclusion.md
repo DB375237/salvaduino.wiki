@@ -18,6 +18,8 @@ A few issues were identified:
 3. (harder) The money box remains idle most of the time wasting power. Power consumption could be reduced using [sleep mode](https://thekurks.net/blog/2018/1/24/guide-to-arduino-sleep-mode).
 
 ### Features
-Since about 50% of the Arduino UNO power is still unused, creative 
+Since about 50% of the Arduino UNO power is still unused, creative makers may introduce new features:
+* turn off LCD backlight when room is dark;
+* require 4-eyes (e.g. master key and user key) to obtain the money (for undependable teenagers);
 
 (next - [Appendix A: Parts Used](../wiki/Appendix-A:-Parts-Used))
