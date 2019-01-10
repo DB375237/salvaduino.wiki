@@ -16,7 +16,7 @@ A BDX53 ([datasheet](https://github.com/DB375237/salvaduino/blob/master/datashee
 ### BDX53 Base Current
 Following the procedure described at the link provided above, with the formula Ib = Ic / hFE, transistor base current has been determined in about 1mA.<br/>
 ```
-650mA (solenoid current) / 750 (transistor min. hFE) = 0.8mA.
+650mA (Ic = solenoid current) / 750 (transistor min. hFE) = 0.8mA.
 ```
 The required transistor base resistance has been determined in 3.6KΩ (maximum).
 ```
