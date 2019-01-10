@@ -6,8 +6,8 @@ This confirms the initial assumption that a simple device like this is well with
 The money box may be improved in different ways.
 
 ### Software
-* Some code is duplicated 
-* polling
+* Refactoring: some instructions are duplicated. This code could be extracted in functions to make sketch smaller and more easily understandable;
+* Interrupts: polling
 
 
 ### Hardware/Sensors
