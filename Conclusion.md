@@ -6,3 +6,6 @@ Information about the coin acceptor can be found [here](https://www.sparkfun.com
 Guidance about how to set up the coin acceptor can be found [here](https://github.com/sparkfun/HaterMatic/wiki/Setting-up-the-coin-acceptor).
 
 ## Configuration (DIP Switch)
+
+
+(next - [Appendix A: Parts Used](../wiki/Appendix-A:-Parts-Used))
