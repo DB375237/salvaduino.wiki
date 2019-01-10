@@ -7,7 +7,7 @@ The money box may be improved in different ways.
 
 ### Software
 * Refactoring: some instructions are duplicated. This code could be extracted in functions to make sketch smaller and more easily understandable/maintenable;
-* Interrupts: the RFID reader supports interrupts. Salvaduino, instead, uses polling to detect the presence of an RFID fob. Since pins 2 and 3 are available, the RFID reader interrupt pin could be wired to INT.0 (pin 2) or INT.1 (pin 3) and the sketch could be modified to use [interrupts](https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/).
+* Interrupts: the RFID reader supports interrupts. Salvaduino, instead, uses polling to detect the presence of an RFID fob. Since pin 2 is available, the RFID reader interrupt pin could be wired to INT.0 (pin 2) and the sketch could be modified to use [interrupts](https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/).
 
 
 ### Hardware/Sensors
