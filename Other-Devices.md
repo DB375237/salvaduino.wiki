@@ -24,4 +24,4 @@ Two (very) basic libraries have been developed to abstract buttons/switchs and b
 Note: the button library implements debouncing logic.
 ```
 
-(next - [Appendix A: Parts Used](../wiki/Appendix-A:-Parts-Used))
+(next - [Conclusion](../wiki/Appendix-A:-Parts-Used))
