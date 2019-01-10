@@ -15,7 +15,7 @@ The money box ('salvadanaio' in italian) has been nicknamed, following an establ
 ## Board/Microcontroller
 The money box is controlled by an Arduino UNO (rev. 1). At the heart of the board lies an ATmega328P microcontroller that, with the following specifications, has more than enough processing power for the task:
 * Flash Memory: 32 KB;
-* RAM: 2 KB;
+* SRAM: 2 KB;
 * EEPROM: 1 KB;
 * Clock: 16 MHz;
 	
