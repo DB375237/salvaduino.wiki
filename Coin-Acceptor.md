@@ -33,6 +33,9 @@ D4 | Coin Reject
 
 ![Connections](https://github.com/DB375237/salvaduino/blob/master/documents/coin-acceptor-wiring.png)
 
+## EEPROM
+The overall amount stored in the money box is saved in the EEPROM after each read. Salvaduino uses EEPROM.update() to perform the write, so it does not rewrites the value if it didn't change. The choice was made to reduce EEPROM wearing.
+
 ## Library
 * A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/CoinAcceptor_1.0) has been developed to abstract coin acceptor behaviour.
 * [Arduino EEPROM Library](https://www.arduino.cc/en/Reference/EEPROM)
