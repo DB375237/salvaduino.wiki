@@ -6,6 +6,9 @@ This confirms the initial assumption that a simple device like this is well with
 The money box may be improved in different ways.
 
 ### Software
+* Some code is duplicated 
+* polling
+
 
 ### Hardware/Sensors
 
