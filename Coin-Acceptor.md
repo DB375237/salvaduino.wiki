@@ -34,7 +34,7 @@ D4 | Coin Reject
 ![Connections](https://github.com/DB375237/salvaduino/blob/master/documents/coin-acceptor-wiring.png)
 
 ## Library
-A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/CoinAcceptor_1.0) has been developed to abstract coin acceptor behaviour.
+* A (very) basic [library](https://github.com/DB375237/salvaduino/blob/master/libraries/CoinAcceptor_1.0) has been developed to abstract coin acceptor behaviour.
 * [Arduino EEPROM Library](https://www.arduino.cc/en/Reference/EEPROM)
 
 (next - [Solenoid Lock & Driver](../wiki/Solenoid-Lock-&-Driver))
