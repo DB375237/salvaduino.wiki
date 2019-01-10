@@ -11,7 +11,10 @@ The money box may be improved in different ways.
 
 
 ### Hardware/Sensors
-The coin tray used (a small plastic kitchen storage containers) was chosen solely because it was readily available.
+The coin tray used (a small plastic kitchen storage container) was chosen solely because it was readily available.
+A few issues were identified:
+1. Being wider than taller means that the 'level' of coins will grow slowly in the vertical direction. This may render tricky the detection of available space (coins will tend to stay for a 'long' time in threshold height. A better solution could be to use a taller than wider container.
+2. The use of an ultrasonic sensor is very likely a poor choice. These devices require a flat surface to operate correctly (this was discovered once installed!). This condition can hardly be obtained by coins randomly dropped in a box.
 
 ### Features
 
