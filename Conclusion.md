@@ -11,6 +11,7 @@ The money box may be improved in different ways.
 
 
 ### Hardware/Sensors
+The coin tray used (a small plastic kitchen storage containers) was chosen solely because it was readily available.
 
 ### Features
 
