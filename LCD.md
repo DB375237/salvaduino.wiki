@@ -11,6 +11,9 @@ Arduino Pin| Function
 A4|SDA for I2C communication with LCD display
 A5|SCL for I2C communication with LCD display
 
+## I2C Address
+Arduino Pin| Function
+
 ## Library
 * NewLiquidCrystal Library for I2C LCD (F. Malpartida)<br />https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home
 * [Arduino Wire Library](https://www.arduino.cc/en/Reference/Wire)
