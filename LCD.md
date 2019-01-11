@@ -12,7 +12,7 @@ A4|SDA for I2C communication with LCD display
 A5|SCL for I2C communication with LCD display
 
 ## I2C Address
-[An I2C scanner](https://playground.arduino.cc/Main/I2cScanner) is a must-have tool 
+An [I2C scanner](https://playground.arduino.cc/Main/I2cScanner) is a must-have tool when you're working with I2C peripherals (especially if they are cheap clones sold with no accompanying documentation!).
 
 ## Library
 * NewLiquidCrystal Library for I2C LCD (F. Malpartida)<br />https://bitbucket.org/fmalpartida/new-liquidcrystal/wiki/Home
