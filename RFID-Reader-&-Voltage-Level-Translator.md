@@ -30,7 +30,7 @@ Polling is used to read RFDI card.
 ```
 
 ## EEPROM
-The IDs for the Master key and the User tag are saved in the EEPROM. Salvaduino uses EEPROM.update() to perform the write, so it does not rewrites the value if it didn't change. The choice was made to reduce EEPROM wearing.
+The IDs for the Master key and the User tag are saved in the EEPROM.
 
 ## Library
 * Library for Mifare RC522 Devices (miguelbalboa) - https://github.com/miguelbalboa/rfid
