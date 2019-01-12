@@ -35,5 +35,6 @@ The IDs for the Master key and the User tag are saved in the EEPROM. Salvaduino 
 ## Library
 * Library for Mifare RC522 Devices (miguelbalboa) - https://github.com/miguelbalboa/rfid
 * [Arduino SPI Library](https://www.arduino.cc/en/Reference/SPI)
+* [Arduino EEPROM Library](https://www.arduino.cc/en/Reference/EEPROM)
 
 (next - [LCD](../wiki/LCD))
